@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anonim Davet</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#111;color:white;text-align:center;display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;}
+.fox{font-size:80px;animation:float 3s ease-in-out infinite;}
+@keyframes float{0%{transform:translateY(0px)}50%{transform:translateY(-10px)}100%{transform:translateY(0px)}}
+h1{color:#ff7a00;margin:10px 0;}
+textarea{width:90%;max-width:400px;height:120px;border-radius:10px;border:none;padding:10px;margin-top:15px;}
+button{margin-top:15px;padding:12px 25px;background:#ff7a00;border:none;border-radius:25px;color:white;font-weight:bold;cursor:pointer;}
+.success{margin-top:10px;color:#00ffae;}
+.shirt{font-size:18px;}
+</style>
+</head>
+<body>
+<div class="fox">🦊🕶️🍹</div>
+<div class="shirt">🌴 Palmiye desenli tatil gömleği mod aktif</div>
+<h1>ANONİM DAVET</h1>
+<p>Etkinlik hakkında düşüncelerini anonim olarak yaz.</p>
+<textarea id="message" placeholder="Etkinlik nerede olsun? Saat kaç? Kimler gelsin?"></textarea>
+<button onclick="sendMessage()">Gönder</button>
+<p class="success" id="success"></p>
+<script>
+function sendMessage(){
+const msg=document.getElementById("message").value;
+if(!msg) return;
+alert("Mesajın iletildi!");
+document.getElementById("message").value="";
+}
+</script>
+</body>
+</html>
